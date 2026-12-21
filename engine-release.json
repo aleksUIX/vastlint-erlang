@@ -1,24 +1,24 @@
 {
   "engine_repository": "https://github.com/aleksUIX/vastlint",
-  "release_tag": "v0.16.11",
-  "nif_crate_version": "0.16.11",
-  "commit": "cea3efc0d8bbb20bb08d04cb73c35b97c03e8161",
+  "release_tag": "v0.16.12",
+  "nif_crate_version": "0.16.12",
+  "commit": "47748465bb581e9cbe2d573150d960220b64b6c9",
   "archives": [
     {
       "name": "vastlint-nif-linux-aarch64.tar.gz",
-      "sha256": "b8b7effdc596bb62b0a96e31b79d6824b9b89936cf1998cb37517bec16bc00fb"
+      "sha256": "7e7df4bae9fa8cdad43ef36cd6aaca4490bc22615f39871b512e27b3504ad7de"
     },
     {
       "name": "vastlint-nif-linux-x86_64.tar.gz",
-      "sha256": "81c3808ef42cc4e9f5662815cb42f9f87524e9678a883a47c7e50680f2da02d7"
+      "sha256": "edfc9525d7968aa64c5a389efa1e6663f68dabbb4d31e38cf08c670a601d299b"
     },
     {
       "name": "vastlint-nif-macos-aarch64.tar.gz",
-      "sha256": "46188c620b48a525f91a12c0858ca39d2d312a8ae1843e7d69620c60611871c9"
+      "sha256": "b4e3f079094b4e2e2ebcf78c87acca3195963f3f3df771aa73c8c7fafadbc54d"
     },
     {
       "name": "vastlint-nif-macos-x86_64.tar.gz",
-      "sha256": "7f8e5ed64e726834e1c13b0c3f084ac31cb772acb67520eedc9deeeef2aa0058"
+      "sha256": "475508cb7fc0e2bbc4cf44e5e7f875349b7a8e073eebebc9b7f3b434ca331f6d"
     }
   ]
 }
