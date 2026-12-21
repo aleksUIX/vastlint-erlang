@@ -45,8 +45,8 @@ defmodule Vastlint.MixProject do
     """
     High-performance VAST XML linter for Elixir and Erlang.
 
-    Validates IAB VAST 2.0–4.4 tags for schema, security, deprecated feature,
-    and CTV issues. Ships precompiled Rustler NIFs for major platforms with a
+    Validates VAST 2.0 through 4.4, VMAP and DAAST XML, including VAST 4.4.1
+    inline SIMID HTML. Ships precompiled Rustler NIFs for major platforms with a
     source-build fallback when needed.
     """
   end

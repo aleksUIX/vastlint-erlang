@@ -4,11 +4,13 @@
 
 In-process validation of VAST 2.0–4.4, VMAP and DAAST using the public [VASTlint engine](https://github.com/aleksUIX/vastlint). The Rustler NIF runs on dirty CPU schedulers. Elixir and Erlang callers use the same engine and rule catalog.
 
+[VAST 4.4.1](https://vastlint.org/docs/vast-4-4/) uses `<VAST version="4.4">`. In a Linear or NonLinear SIMID `InteractiveCreativeFile`, supply a URI or a single non-empty `HTMLResource`. VASTlint 0.17.0 reports `VAST-4.4-simid-payload` if the payload is empty or mixes both forms.
+
 ## Install a published Hex package.
 
-Available versions are listed on [Hex](https://hex.pm/packages/vastlint), with API docs on [HexDocs](https://hexdocs.pm/vastlint). The published 0.16.1 and 0.16.2 packages have stale loader metadata and incompatible precompiled archive names and contents. Use the source-build instructions below until the coordinated patch release publishes corrected artifacts.
+Add `{:vastlint, "~> 0.17.0"}` to the dependencies in `mix.exs` and run `mix deps.get`. See [Hex](https://hex.pm/packages/vastlint) for releases and [HexDocs](https://hexdocs.pm/vastlint) for the API.
 
-The corrected release path packages the library under the exact filename expected by RustlerPrecompiled, using the library's NIF ABI 2.15 rather than the build host's OTP version. The loader takes its engine version from `mix.exs`; `engine-release.json` pins the matching public source release. The checksum file verifies the binding release archives. A source build requires the corresponding public engine checkout and Rust.
+Versions 0.16.1 and 0.16.2 had incompatible precompiled archives. Upgrade to 0.17.0 for the matching loader and NIF checksums. A source build requires Rust.
 
 ## Validate from Elixir.
 
